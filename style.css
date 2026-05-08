@@ -511,13 +511,11 @@ img {
 
 .about-image {
     width: 100%;
-    aspect-ratio: 4/5;
+    aspect-ratio: 3/4;
     border-radius: var(--radius-lg);
     overflow: hidden;
     position: relative;
-    background: linear-gradient(135deg,
-        rgba(6, 182, 212, 0.2),
-        rgba(139, 92, 246, 0.2));
+    background: #000;
 }
 
 .about-image-placeholder {
@@ -531,6 +529,19 @@ img {
         rgba(6, 182, 212, 0.08),
         rgba(139, 92, 246, 0.08));
     position: relative;
+}
+
+.about-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+    transition: transform var(--transition-smooth);
+}
+
+.about-image:hover .about-photo {
+    transform: scale(1.03);
 }
 
 .about-image-placeholder::before {
